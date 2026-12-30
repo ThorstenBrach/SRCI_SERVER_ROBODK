@@ -136,5 +136,5 @@ find the cause. It contains robot names, client address and log: read it before 
 ## License
 
 Free to use, also commercially. Please do not pass the DLL on, link to the [releases](https://github.com/ThorstenBrach/SRCI_SERVER_ROBODK/releases)
-instead. The terms are in [LICENSE.md](LICENSE.md), third-party components in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Use at your
+instead. Only RoboDK may also distribute it, through its Add-in Marketplace. The terms are in [LICENSE.md](LICENSE.md), third-party components in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Use at your
 own risk.
