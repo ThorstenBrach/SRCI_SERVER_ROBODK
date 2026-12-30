@@ -15,8 +15,7 @@ This license applies to the compiled add-in `SrciRoboDkPlugin.dll` and the files
    **Exception for RoboDK.** RoboDK Inc. and its affiliated companies (among them RoboDK Global SLU and RoboDK Europe Limited)
    may host, list and distribute the unmodified Software, with this license and the third-party notices included, through the
    RoboDK Add-in Marketplace and their other official channels, free of charge. Packing the unmodified files into a RoboDK
-   add-in package (RDKP) is not a change in the sense of section 3. This exception also applies to version 0.3.0, whose
-   package contains this license without it. It gives no right to the source code and none to the SRCI SDK.
+   add-in package (RDKP) is not a change in the sense of section 3. 
 
 3. **No changes.** You may not modify, reverse engineer, decompile or disassemble the Software, and you may not remove
    copyright notices. This does not apply where mandatory law allows it, or where the license of a third-party component
