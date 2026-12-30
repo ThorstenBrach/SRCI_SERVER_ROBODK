@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://github.com/ThorstenBrach/SRCI_SERVER_ROBODK/blob/main/docs/USER_GUIDE.md
+    about: Every setting, display and button of the add-in, and typical problems.
+  - name: SRCI documentation (wiki)
+    url: https://github.com/ThorstenBrach/SRCI/wiki
+    about: User manual of the SRCI clients, concepts and function blocks.
+  - name: Report a security problem
+    url: https://github.com/ThorstenBrach/SRCI_SERVER_ROBODK/security/advisories/new
+    about: Please report security problems privately, not as a public issue.

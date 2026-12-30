@@ -1,0 +1,80 @@
+name: "⭐ Feature or enhancement request"
+description: "Propose something new."
+title: "[Feature Request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search for existing issues](https://github.com/ThorstenBrach/SRCI_SERVER_ROBODK/issues?q=is%3Aissue) before filing a new one.
+        Everything you write here is public. For a security problem use "Report a security problem" on the previous page.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem"
+      description: "What do you want to do, and what is missing today? One request per issue, please."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed solution"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives"
+      description: "Other solutions or workarounds you have considered."
+    validations:
+      required: false
+  - type: dropdown
+    id: part
+    attributes:
+      label: "Part of the add-in"
+      options:
+        - "SRCI commands and motion"
+        - "Settings"
+        - "Status window, log and diagnosis"
+        - "Items in the station (tools, frames, I/O, programs)"
+        - "Streaming (experimental)"
+        - "Documentation"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: "Reference to the SRCI specification"
+      description: "Chapter / table, if any."
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "Add-in version"
+      description: "Filled in by SRCI > Request a feature. Otherwise: SRCI > About > Copy version info."
+      placeholder: "e.g. 0.3.0, commit 1234abc"
+    validations:
+      required: false
+  - type: input
+    id: robodk_version
+    attributes:
+      label: "RoboDK version"
+      placeholder: "e.g. 6.1.1"
+    validations:
+      required: false
+  - type: input
+    id: windows_version
+    attributes:
+      label: "Windows version"
+      placeholder: "e.g. 10.0.26100 or Windows 11 24H2"
+    validations:
+      required: false
+  - type: checkboxes
+    id: confidential
+    attributes:
+      label: "Confidential content"
+      options:
+        - label: "The issue contains no confidential data (names, passwords, IP addresses, documents)."
+          required: true

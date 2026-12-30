@@ -1,0 +1,8 @@
+# candidates for a release, uploaded as release assets and never committed
+release_candidates/
+release_*/
+*.dll
+*.zip
+*.pdb
+*.lib
+*.exe

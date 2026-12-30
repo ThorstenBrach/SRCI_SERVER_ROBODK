@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Clients on the left send SRCI telegrams over TCP/IP to RoboDK, the add-in runs one server per robot">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/></marker></defs>
+<rect x="1" y="1" width="958" height="398" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="160" y="36" text-anchor="middle" font-size="18" font-weight="600" fill="#e6edf3">Clients: your application</text>
+<rect x="20" y="52" width="280" height="326" rx="10" fill="#0f1f38" stroke="#3b82f6"/>
+<rect x="36" y="70" width="248" height="62" rx="8" fill="#13294b" stroke="#2f5fa8"/>
+<text x="160" y="97" text-anchor="middle" font-size="16" font-weight="600" fill="#bfdbfe">PLC library</text>
+<text x="160" y="118" text-anchor="middle" font-size="13" fill="#b1bac4">TwinCAT, CODESYS</text>
+<rect x="36" y="146" width="248" height="62" rx="8" fill="#13294b" stroke="#2f5fa8"/>
+<text x="160" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#bfdbfe">Python client</text>
+<text x="160" y="194" text-anchor="middle" font-size="13" fill="#b1bac4">scripts, teach pendant in the browser</text>
+<rect x="36" y="222" width="248" height="62" rx="8" fill="#13294b" stroke="#2f5fa8"/>
+<text x="160" y="249" text-anchor="middle" font-size="16" font-weight="600" fill="#bfdbfe">C++ client</text>
+<text x="160" y="270" text-anchor="middle" font-size="13" fill="#b1bac4">Windows, Linux</text>
+<rect x="36" y="298" width="248" height="62" rx="8" fill="#13294b" stroke="#2f5fa8"/>
+<text x="160" y="325" text-anchor="middle" font-size="16" font-weight="600" fill="#bfdbfe">ROS 2 driver</text>
+<text x="160" y="346" text-anchor="middle" font-size="13" fill="#b1bac4">in development</text>
+<text x="695" y="36" text-anchor="middle" font-size="18" font-weight="600" fill="#e6edf3">RoboDK with the SRCI add-in</text>
+<rect x="450" y="52" width="490" height="326" rx="10" fill="#0d2618" stroke="#22a052"/>
+<text x="375" y="78" text-anchor="middle" font-size="13" fill="#b1bac4">SRCI telegrams</text>
+<text x="375" y="96" text-anchor="middle" font-size="13" fill="#b1bac4">over TCP/IP</text>
+<rect x="470" y="84" width="200" height="74" rx="8" fill="#33200c" stroke="#d97706"/>
+<text x="570" y="116" text-anchor="middle" font-size="16" font-weight="600" fill="#fed7aa">SRCI server</text>
+<text x="570" y="138" text-anchor="middle" font-size="13" fill="#b1bac4">port 5000</text>
+<rect x="740" y="84" width="180" height="74" rx="8" fill="#12351f" stroke="#22a052"/>
+<text x="830" y="116" text-anchor="middle" font-size="16" font-weight="600" fill="#bbf7d0">Robot 1</text>
+<text x="830" y="138" text-anchor="middle" font-size="13" fill="#b1bac4">of the station</text>
+<path d="M300 121 L467 121" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M670 121 L737 121" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="470" y="178" width="200" height="74" rx="8" fill="#33200c" stroke="#d97706"/>
+<text x="570" y="210" text-anchor="middle" font-size="16" font-weight="600" fill="#fed7aa">SRCI server</text>
+<text x="570" y="232" text-anchor="middle" font-size="13" fill="#b1bac4">port 5001</text>
+<rect x="740" y="178" width="180" height="74" rx="8" fill="#12351f" stroke="#22a052"/>
+<text x="830" y="210" text-anchor="middle" font-size="16" font-weight="600" fill="#bbf7d0">Robot 2</text>
+<text x="830" y="232" text-anchor="middle" font-size="13" fill="#b1bac4">of the station</text>
+<path d="M300 215 L467 215" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M670 215 L737 215" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="470" y="272" width="200" height="74" rx="8" fill="#33200c" stroke="#d97706"/>
+<text x="570" y="304" text-anchor="middle" font-size="16" font-weight="600" fill="#fed7aa">SRCI server</text>
+<text x="570" y="326" text-anchor="middle" font-size="13" fill="#b1bac4">port 5002 ...</text>
+<rect x="740" y="272" width="180" height="74" rx="8" fill="#12351f" stroke="#22a052"/>
+<text x="830" y="304" text-anchor="middle" font-size="16" font-weight="600" fill="#bbf7d0">more robots</text>
+<text x="830" y="326" text-anchor="middle" font-size="13" fill="#b1bac4">of the station</text>
+<path d="M300 309 L467 309" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M670 309 L737 309" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+</svg>

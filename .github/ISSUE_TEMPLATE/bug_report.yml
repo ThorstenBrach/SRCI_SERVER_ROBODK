@@ -1,0 +1,97 @@
+name: "🕷️ Bug report"
+description: "Report errors or unexpected behavior."
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search for existing issues](https://github.com/ThorstenBrach/SRCI_SERVER_ROBODK/issues?q=is%3Aissue) before filing a new one.
+        Everything you write here is public. For a security problem use "Report a security problem" on the previous page.
+  - type: input
+    id: version
+    attributes:
+      label: "Add-in version"
+      description: "Filled in by SRCI > Report an issue. Otherwise: SRCI > About > Copy version info."
+      placeholder: "e.g. 0.3.0, commit 1234abc"
+    validations:
+      required: true
+  - type: input
+    id: robodk_version
+    attributes:
+      label: "RoboDK version"
+      placeholder: "e.g. 6.1.1"
+    validations:
+      required: false
+  - type: input
+    id: windows_version
+    attributes:
+      label: "Windows version"
+      placeholder: "e.g. 10.0.26100 or Windows 11 24H2"
+    validations:
+      required: false
+  - type: dropdown
+    id: client
+    attributes:
+      label: "SRCI client"
+      options:
+        - "PLC (TwinCAT, CODESYS)"
+        - "Python"
+        - "C++"
+        - "ROS 2"
+        - "Other"
+        - "No client involved"
+    validations:
+      required: true
+  - type: input
+    id: client_version
+    attributes:
+      label: "Client version"
+      placeholder: "e.g. 1.5.8"
+    validations:
+      required: false
+  - type: textarea
+    id: current
+    attributes:
+      label: "What happened?"
+      description: "Include error / warning IDs (e.g. 16#8C04)."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+      description: "A reference to the SRCI specification (chapter / table) helps."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: robot
+    attributes:
+      label: "Robot model in RoboDK"
+      placeholder: "e.g. KUKA KR 6 R900"
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Log or diagnosis (voluntary)"
+      description: "Status window > Log > Save diagnosis writes a text file, drag it into this field. It contains names of robots and the station, the address of the client and file paths: read it first and remove what is confidential."
+    validations:
+      required: false
+  - type: checkboxes
+    id: confidential
+    attributes:
+      label: "Confidential content"
+      options:
+        - label: "The issue contains no confidential data (names, passwords, IP addresses, documents)."
+          required: true
