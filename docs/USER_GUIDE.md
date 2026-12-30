@@ -77,9 +77,7 @@ print(RDK.PluginCommand("SRCI Server for RoboDK", "Start"))  # or "Stop"; the an
 
 **SRCI > Settings ...**
 
-![Settings of a robot, streaming version](images/settings_streaming.png)
-
-*The pictures show the streaming version. The normal version does not have the group "Streaming".*
+![Settings of a robot](images/settings_robot.png)
 
 The list on the left selects a page, the page is on the right. Its head always shows what you are changing:
 
@@ -170,6 +168,8 @@ The add-in does not take these values from the robot in RoboDK. Set them to matc
 
 **Streaming version only, experimental.** What the robot does when a stream breaks off while the robot moves, for example
 because set points are missing or the connection is lost.
+
+![Settings of a robot, streaming version with the group "Streaming"](images/settings_streaming.png)
 
 | Setting | Default | Range | Meaning |
 |---|---|---|---|

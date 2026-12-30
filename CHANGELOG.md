@@ -8,6 +8,7 @@ versions follow [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - License: RoboDK may distribute the unmodified add-in through its Add-in Marketplace, also version 0.3.0
+- User guide: pictures of the settings show the normal version
 
 ### With streaming (experimental pre-release, will follow)
 
